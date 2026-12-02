@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+  <title id="title">A calm closing note for the SoftSpace research archive.</title>
+  <desc id="desc">Sound waves travel toward a cushion and fade, a separate decorative animation representing the research question. Not measured sound attenuation.</desc>
+  <style>
+    @keyframes travel { to { stroke-dashoffset:-80 } }
+    @keyframes fade { 0%,100% { opacity:.3 } 50% { opacity:.9 } }
+    @keyframes settle { 0%,100% { transform:scaleX(1) } 50% { transform:scaleX(.94) } }
+    .wave { stroke-dasharray:7 13; animation:travel 8s linear infinite,fade 5s ease-in-out infinite }
+    .wave:nth-of-type(2) { animation-delay:-1.8s }
+    .wave:nth-of-type(3) { animation-delay:-3.6s }
+    .pad { transform-box:fill-box; transform-origin:center; animation:settle 9s ease-in-out infinite }
+    @media(prefers-reduced-motion:reduce) { .wave,.pad { animation:none!important } }
+  </style>
+  <rect width="1120" height="260" rx="18" fill="#0E1116"/>
+  <path d="M28 18H1092" stroke="#363348" stroke-width="2" stroke-linecap="round"/>
+  <text x="40" y="77" fill="#F3D962" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">SOFTSPACE / ARCHIVE CLOSED</text>
+  <text x="40" y="131" fill="#F8F8F3" font-family="Arial,sans-serif" font-size="33" font-weight="700">Two ideas. One transparent record.</text>
+  <text x="40" y="176" fill="#BCFCF6" font-family="Arial,sans-serif" font-size="18">Preserve the evidence. Keep the limits visible.</text>
+  <text x="40" y="224" fill="#A783F7" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.1">CLOSED 27 OCTOBER 2026 · PHYSICAL VALIDATION NOT PERFORMED</text>
+  <g fill="none" stroke-linecap="round">
+    <path class="wave" d="M670 92q24 30 0 60M712 78q36 44 0 88" stroke="#FF4081" stroke-width="3"/>
+    <path class="wave" d="M754 65q48 57 0 114" stroke="#F3D962" stroke-width="3"/>
+    <path class="wave" d="M796 52q60 70 0 140" stroke="#A783F7" stroke-width="3"/>
+    <path d="M840 132h70" stroke="#BCFCF6" stroke-width="2" stroke-dasharray="4 10" opacity=".7"/>
+  </g>
+  <g class="pad">
+    <rect x="923" y="73" width="118" height="118" rx="43" fill="#191726" stroke="#A783F7" stroke-width="3"/>
+    <rect x="941" y="91" width="82" height="82" rx="32" fill="#252135" stroke="#BCFCF6" stroke-width="2"/>
+    <path d="M965 132q17-24 34 0" fill="none" stroke="#F3D962" stroke-width="3" stroke-linecap="round"/>
+    <path d="M973 144h18" stroke="#FF4081" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+  <title id="title">SoftSpace research archive: two comfort concepts, documented evidence, and unresolved validation.</title>
+  <desc id="desc">Decorative headphone concept art with softly moving hinges and cushions. It is not CAD geometry or a manufactured prototype.</desc>
+  <style>
+    @keyframes hinge { 0%,100% { transform: rotate(-2deg) } 50% { transform: rotate(2deg) } }
+    @keyframes cushion { 0%,100% { opacity:.62; transform:scale(.98) } 50% { opacity:1; transform:scale(1.02) } }
+    .hinge { transform-box:fill-box; transform-origin:50% 12%; animation:hinge 11s ease-in-out infinite }
+    .cushion { transform-box:fill-box; transform-origin:center; animation:cushion 7s ease-in-out infinite }
+    @media(prefers-reduced-motion:reduce) { .hinge,.cushion { animation:none!important } }
+  </style>
+  <rect width="640" height="760" rx="18" fill="#0E1116"/>
+  <path d="M24 26H616" fill="none" stroke="#A783F7" stroke-width="2" stroke-linecap="round"/>
+  <text x="34" y="69" fill="#BCFCF6" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">SOFTSPACE / RESEARCH ARCHIVE</text>
+  <text x="34" y="151" fill="#F8F8F3" font-family="Arial,sans-serif" font-size="46" font-weight="700">Two comfort</text>
+  <text x="34" y="207" fill="#F8F8F3" font-family="Arial,sans-serif" font-size="46" font-weight="700">ideas.</text>
+  <text x="34" y="267" fill="#BCFCF6" font-family="Arial,sans-serif" font-size="43" font-weight="700">Evidence, kept.</text>
+  <text x="36" y="310" fill="#A783F7" font-family="Arial,sans-serif" font-size="16">Headset and glasses-friendly cushion research</text>
+  <rect x="34" y="337" width="272" height="40" rx="20" fill="#191726" stroke="#F3D962"/>
+  <circle cx="56" cy="357" r="5" fill="#FF4081"/>
+  <text x="73" y="362" fill="#F3D962" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".7">CLOSED · 27 OCTOBER 2026</text>
+  <g transform="translate(118 397) scale(.94)">
+    <path d="M54 248V168C54 0 370 0 370 168v80" fill="none" stroke="#A783F7" stroke-width="24" stroke-linecap="round"/>
+    <path d="M77 166C77 29 347 29 347 166" fill="none" stroke="#363348" stroke-width="7" stroke-linecap="round"/>
+    <g class="hinge">
+      <rect x="22" y="208" width="82" height="142" rx="32" fill="#191726" stroke="#FF4081" stroke-width="3"/>
+      <rect class="cushion" x="39" y="222" width="48" height="113" rx="22" fill="#252135" stroke="#A783F7" stroke-width="3"/>
+      <path d="M63 241v74" stroke="#FF4081" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g class="hinge" style="animation-delay:-5.5s">
+      <rect x="320" y="208" width="82" height="142" rx="32" fill="#191726" stroke="#BCFCF6" stroke-width="3"/>
+      <rect class="cushion" x="337" y="222" width="48" height="113" rx="22" fill="#252135" stroke="#A783F7" stroke-width="3"/>
+      <path d="M361 241v74" stroke="#BCFCF6" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path d="M135 263h66v42h-66zM251 263h66v42h-66zM201 276q25-18 50 0" fill="none" stroke="#F3D962" stroke-width="3" stroke-linejoin="round"/>
+    <text x="212" y="389" text-anchor="middle" fill="#A783F7" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">DECORATIVE CONCEPT ART · NOT CAD</text>
+  </g>
+</svg>
